@@ -25,8 +25,14 @@ Or with npm:
 npm install @discloai/core
 ```
 
+## Get Early Access
+
+The SDK is installable today. The managed dashboard (site config, audit log viewer, compliance PDF reports) is in early access — [join the waitlist at discloai.com](https://discloai.com) to get notified when your spot opens.
+
+65 days until enforcement begins.
+
 ## Links
 
-- **Website:** [discloai.com](https://discloai.com)
+- **Waitlist / early access:** [discloai.com](https://discloai.com)
 - **SDK:** [@discloai/core](https://www.npmjs.com/package/@discloai/core)
 - **Docs:** [discloai.com/docs](https://discloai.com/docs)
